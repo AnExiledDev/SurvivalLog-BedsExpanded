@@ -1,5 +1,5 @@
 Name: Beds Expanded
-Summary: Adds three new beds. The Memory Foam Bed gives more Stamina than any other bed, the Heated Bed warms its room while you sleep, and the Canopy Bed gives Morale after a full sleep. Craft them at the workbench or buy them in furniture shops before the disaster. Dye them in 8 colors. Stamina, heat, Morale, power, materials and prices are settings, and one setting makes removal safe.
+Summary: Adds three new beds. The Memory Foam Bed gives more Stamina than any other bed, the Heated Bed warms its room while you sleep, and the Canopy Bed gives Morale after a full sleep. Craft them, or buy them in furniture shops before the disaster. Dye them in 8 colors. Stamina, heat, Morale, materials and prices are settings, and one makes removal safe.
 
 Description (BBCode):
 [center][img]https://sldb.core-directive.com/media/save/3-remove-with-care.png[/img][/center]
