@@ -29,8 +29,8 @@ public static class Texts
         public static readonly Phrase Name = new("Heated Bed", "电热床");
 
         public static readonly Phrase Description = new(
-            "A steel bed with an electric blanket and a radiator for a headboard. Warms the room while it is switched on and has power.",
-            "铁架床，配有电热毯，床头就是一组暖气片。通电并开启时会为房间供暖。");
+            "A steel bed with an electric blanket and a radiator for a headboard. Warms the room while someone sleeps in it, as long as there is power.",
+            "铁架床，配有电热毯，床头就是一组暖气片。通电时，有人睡在上面就会给房间供暖。");
     }
 
     public static class Canopy

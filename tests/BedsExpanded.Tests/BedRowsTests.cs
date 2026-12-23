@@ -95,17 +95,19 @@ public class BedRowsTests
     }
 
     [Fact]
-    public void OnlyTheHeatedBedIsElectricalAndHasTheHeatersButtons()
+    public void OnlyTheHeatedBedIsElectricalAndItRunsOnlyWhileInUse()
     {
         var kind = BedRows.Heated;
         var plan = BedRows.Plan(kind, MaterialList.Standard(kind.Defaults.Materials), kind.Defaults with { PowerCost = 5, HeatOutput = 2 });
 
         Assert.Equal((true, 5, 2), ((bool)Field(plan, Table.Furniture, "IsElectrical"), (int)Field(plan, Table.Furniture, "PowerCost"), (int)Field(plan, Table.Furniture, "HeatOutput")));
-        Assert.Equal(new[] { kind.Sleep, kind.Nap, 1620, 1722, 1723 }, (int[])Field(plan, Table.Furniture, "FurnitureFunc"));
+        // 1 is the game's mode for a computer or a treadmill: on while an action runs on it. No button switches it by hand.
+        Assert.Equal(1, (int)Field(plan, Table.Furniture, "PowerMode"));
+        Assert.Equal(new[] { kind.Sleep, kind.Nap }, (int[])Field(plan, Table.Furniture, "FurnitureFunc"));
 
         Assert.All(new[] { BedRows.Foam, BedRows.Canopy }, other =>
         {
-            Assert.DoesNotContain(Row(Plan(other), Table.Furniture).Fields, field => field.Name is "IsElectrical" or "PowerCost" or "HeatOutput");
+            Assert.DoesNotContain(Row(Plan(other), Table.Furniture).Fields, field => field.Name is "IsElectrical" or "PowerMode" or "PowerCost" or "HeatOutput");
             Assert.Equal(new[] { other.Sleep, other.Nap }, (int[])Field(Plan(other), Table.Furniture, "FurnitureFunc"));
         });
     }
@@ -130,13 +132,13 @@ public class BedRowsTests
         Assert.Equal(75, Field(plan, Table.Furniture, "FurniturePrice"));
     }
 
-    // The Heated Bed draws and gives what the Electric Heater does, and only the Memory Foam Bed beats the Wooden Bed's sleep.
+    // The Heated Bed draws and gives what the Electric Heater does, and its sleep and the Canopy Bed's are halfway between the Wooden Bed's 1.25 and the Memory Foam Bed's 1.5.
     [Fact]
     public void TheDefaultsAreAsDesigned()
     {
         Assert.Equal(new BedSettings(1.5f, "20377:2, 20373:1, 20103:4, 20214:3", 5, 240, 1), BedRows.Foam.Defaults);
-        Assert.Equal(new BedSettings(1.25f, "20361:3, 20214:2, 20210:2, 20372:1", 4, 160, 2, PowerCost: 8, HeatOutput: 1), BedRows.Heated.Defaults);
-        Assert.Equal(new BedSettings(1.25f, "20106:4, 20376:2, 20361:1, 20214:3", 3, 140, 2, WakeMorale: 10f), BedRows.Canopy.Defaults);
+        Assert.Equal(new BedSettings(1.375f, "20361:3, 20214:2, 20210:2, 20372:1", 4, 160, 2, PowerCost: 8, HeatOutput: 1), BedRows.Heated.Defaults);
+        Assert.Equal(new BedSettings(1.375f, "20106:4, 20376:2, 20361:1, 20214:3", 3, 140, 2, WakeMorale: 20f), BedRows.Canopy.Defaults);
         Assert.All(BedRows.All, kind => Assert.InRange(kind.Defaults.CraftLevel, BedRows.LowestCraftLevel, BedRows.TopCraftLevel));
     }
 

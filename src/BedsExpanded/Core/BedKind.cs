@@ -56,7 +56,7 @@ public sealed record BedKind
     public string DyedMaterial { get; init; } = "";
 
 
-    /// <summary>Runs on power, and warms its room while it is on.</summary>
+    /// <summary>Runs on power, and warms its room while someone sleeps in it.</summary>
     public bool IsHeated { get; init; }
 
     /// <summary>Gives Morale after a full sleep.</summary>

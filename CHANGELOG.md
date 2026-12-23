@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0
+
+- The Heated Bed now runs only while someone sleeps or naps in it. It turns itself on and off, and draws no power the rest of the time.
+- The Heated Bed and the Canopy Bed give more Stamina: 96.25 for a full sleep, halfway between the Wooden Bed and the Memory Foam Bed.
+- The Canopy Bed gives 20 Morale after a full sleep, up from 10.
+
 ## 0.1.0
 
 - First version, made for Survival Log 1.2.24806. Needs Exiled's Toolkit 0.33.0 or newer.

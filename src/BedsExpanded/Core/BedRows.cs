@@ -66,9 +66,6 @@ public static class BedRows
     public static readonly (int Func, int Action, int Effect) WoodenSleep = (1708, 1904, 8009);
     public static readonly (int Func, int Action, int Effect) WoodenNap = (1709, 1905, 8010);
 
-    /// <summary>The Electric Heater's buttons: Warm Up, Turn On and Turn Off.</summary>
-    public static readonly IReadOnlyList<int> HeaterFuncs = new[] { 1620, 1722, 1723 };
-
     /// <summary>
     /// What the plain Bed's effects give: stamina each half hour of a sleep, more at the end of a full one, and stamina
     /// each half hour of a nap. The game's better beds hold these times their recovery (Iron 1.1, Wooden 1.25).
@@ -118,7 +115,7 @@ public static class BedRows
         DyedMaterial = "Quilt",
         IsHeated = true,
         // The Electric Heater's power and heat.
-        Defaults = new BedSettings(Recovery: 1.25f, Materials: "20361:3, 20214:2, 20210:2, 20372:1", CraftLevel: 4, ShopPrice: 160, ShopStock: 2, PowerCost: 8, HeatOutput: 1),
+        Defaults = new BedSettings(Recovery: 1.375f, Materials: "20361:3, 20214:2, 20210:2, 20372:1", CraftLevel: 4, ShopPrice: 160, ShopStock: 2, PowerCost: 8, HeatOutput: 1),
     };
 
     public static readonly BedKind Canopy = new()
@@ -134,7 +131,7 @@ public static class BedRows
         IconFile = "UI_Item_Icon_Bed_Canopy.png",
         DyedMaterial = "Curtain",
         GivesMorale = true,
-        Defaults = new BedSettings(Recovery: 1.25f, Materials: "20106:4, 20376:2, 20361:1, 20214:3", CraftLevel: 3, ShopPrice: 140, ShopStock: 2, WakeMorale: 10f),
+        Defaults = new BedSettings(Recovery: 1.375f, Materials: "20106:4, 20376:2, 20361:1, 20214:3", CraftLevel: 3, ShopPrice: 140, ShopStock: 2, WakeMorale: 20f),
     };
 
     public static readonly IReadOnlyList<BedKind> All = new[] { Foam, Heated, Canopy };
@@ -205,7 +202,7 @@ public static class BedRows
                 new RowField("Name_Local", Zh(name)),
                 new RowField("Des", des),
                 new RowField("Des_Local", Zh(des)),
-                new RowField("FurnitureFunc", kind.IsHeated ? HeaterFuncs.Prepend(kind.Nap).Prepend(kind.Sleep).ToArray() : new[] { kind.Sleep, kind.Nap }),
+                new RowField("FurnitureFunc", new[] { kind.Sleep, kind.Nap }),
                 // Only what the furniture card says; the effects below hold the stamina.
                 new RowField("RestoreCoeff", settings.Recovery),
                 new RowField("ResName", kind.ResName),
@@ -226,6 +223,9 @@ public static class BedRows
                 {
                     new RowField("IsElectrical", true),
                     new RowField("ElectricalType", 1),
+                    // On only while someone uses it, like a computer: the game switches it on when a sleep or nap starts
+                    // and off when it ends or is cut short.
+                    new RowField("PowerMode", 1),
                     new RowField("PowerCost", settings.PowerCost),
                     new RowField("HeatOutput", settings.HeatOutput),
                 }).ToArray(),

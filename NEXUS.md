@@ -1,5 +1,5 @@
 Name: Beds Expanded
-Summary: Adds three new beds. The Memory Foam Bed gives more Stamina than any other bed, the Heated Bed warms its room, and the Canopy Bed gives Morale after a full sleep. Craft them at the workbench or buy them in furniture shops before the disaster. Dye them in 8 colors. Stamina, heat, Morale, power, materials and prices are settings, and one setting makes removal safe.
+Summary: Adds three new beds. The Memory Foam Bed gives more Stamina than any other bed, the Heated Bed warms its room while you sleep, and the Canopy Bed gives Morale after a full sleep. Craft them at the workbench or buy them in furniture shops before the disaster. Dye them in 8 colors. Stamina, heat, Morale, power, materials and prices are settings, and one setting makes removal safe.
 
 Description (BBCode):
 [center][img]https://sldb.core-directive.com/media/save/3-remove-with-care.png[/img][/center]
@@ -9,7 +9,7 @@ Beds Expanded adds three new beds to Survival Log, and each one is good at somet
 [size=5]Main features[/size]
 [list]
 [*][b]Memory Foam Bed[/b]: gives the most Stamina of any bed. It's the late-game one, with the highest price and Production level.[/*]
-[*][b]Heated Bed[/b]: warms its room like an Electric Heater while it's switched on and has power. You can sleep in it without power, but it won't warm the room.[/*]
+[*][b]Heated Bed[/b]: warms its room like an Electric Heater while someone sleeps or naps in it. It turns itself on and off, and draws no power the rest of the time. You can sleep in it without power, but it won't warm the room.[/*]
 [*][b]Canopy Bed[/b]: gives Morale when you sleep the full 6 hours. Waking early or taking a nap gives none.[/*]
 [*][b]Craft or buy[/b]: each recipe shows at the workbench once you reach its Production level. Before the disaster, the furniture shops that sell the Wooden Bed sell the new beds too.[/*]
 [*][b]Dye them[/b]: craft a bed in any of the game's 8 colors, or dye it later like other furniture. The color goes on the Memory Foam Bed's duvet, the Heated Bed's quilt and the Canopy Bed's curtains.[/*]
@@ -23,8 +23,8 @@ Stamina is for a full 6-hour sleep, before talents and buffs. A sleep ends early
 [list]
 [*]The game's beds: the plain Bed gives 70 Stamina, the Iron Single Bed 77 and the Wooden Bed 87.5.[/*]
 [*]Memory Foam Bed: 105 Stamina. Production level 5, or 240 in the shops.[/*]
-[*]Heated Bed: 87.5 Stamina, and draws 8 power. Production level 4, or 160 in the shops.[/*]
-[*]Canopy Bed: 87.5 Stamina and 10 Morale. Production level 3, or 140 in the shops.[/*]
+[*]Heated Bed: 96.25 Stamina, and draws 8 power while in use. Production level 4, or 160 in the shops.[/*]
+[*]Canopy Bed: 96.25 Stamina and 20 Morale. Production level 3, or 140 in the shops.[/*]
 [/list]
 
 [center][img]https://sldb.core-directive.com/img/mods-banner.jpg[/img]
@@ -65,7 +65,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-BedsExpan
 [size=5]主要功能[/size]
 [list]
 [*][b]记忆棉床[/b]：恢复的体力比其他床都多。它是后期用的床，价格和所需的生产等级也最高。[/*]
-[*][b]电热床[/b]：通电并开启时，像电暖器一样给房间供暖。没电也能睡，只是不供暖。[/*]
+[*][b]电热床[/b]：有人睡觉或小睡时，像电暖器一样给房间供暖。它会自动开关，没人用时不耗电。没电也能睡，只是不供暖。[/*]
 [*][b]四柱床[/b]：睡满 6 小时会增加心态。提前醒来或小睡没有。[/*]
 [*][b]制作或购买[/b]：达到对应的生产等级后，配方就会出现在工作台。灾难前，卖实木床的家具店也会卖这些新床。[/*]
 [*][b]可以染色[/b]：制作时可以选 8 种颜色中的任意一种，之后也能像其他家具一样再染色。变色的是记忆棉床的羽绒被、电热床的绗缝被和四柱床的床帘。[/*]
@@ -79,8 +79,8 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-BedsExpan
 [list]
 [*]游戏里的床：普通的床恢复 70 体力，单人铁床 77，实木床 87.5。[/*]
 [*]记忆棉床：恢复 105 体力。需要生产等级 5，商店价格 240。[/*]
-[*]电热床：恢复 87.5 体力，耗电 8。需要生产等级 4，商店价格 160。[/*]
-[*]四柱床：恢复 87.5 体力，增加 10 心态。需要生产等级 3，商店价格 140。[/*]
+[*]电热床：恢复 96.25 体力，使用时耗电 8。需要生产等级 4，商店价格 160。[/*]
+[*]四柱床：恢复 96.25 体力，增加 20 心态。需要生产等级 3，商店价格 140。[/*]
 [/list]
 
 [url=https://www.nexusmods.com/survivallog/mods/73]获取 Mod Manager[/url]，在游戏里设置所有模组。[url=https://sldb.core-directive.com/zh/]打开 Survival Log 维基[/url]，物品、配方、地图一查就有。

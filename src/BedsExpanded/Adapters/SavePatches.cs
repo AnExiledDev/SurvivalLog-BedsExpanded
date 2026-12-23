@@ -30,6 +30,7 @@ internal static class SavePatches
         hooks.Patch(typeof(SavePatches), typeof(AgentManager), "DeduplicateAgentSavesForLoad", prefix: nameof(LoadAsBed), consequence: IfMissed);
         hooks.Patch(typeof(SavePatches), typeof(GameSaveManager), "CloneAgentSave", postfix: nameof(KeepMarkerOnClone), consequence: IfMissed);
         hooks.Patch(typeof(SavePatches), typeof(AgentManager), "SaveGame", new[] { typeof(SaveChildData), typeof(int) }, postfix: nameof(ChapterAsStock), consequence: IfMissed);
+        hooks.Patch(typeof(SavePatches), typeof(PowerManager), "SaveGame", postfix: nameof(SaveSwitchedOff), consequence: "a Heated Bed saved while someone sleeps in it may stay on after loading");
     }
 
     private static void SaveAsStock(AgentSave __0)
@@ -101,6 +102,34 @@ internal static class SavePatches
         catch (Exception ex)
         {
             _hooks?.Fail("keeping a bed through a chapter move", ex);
+        }
+    }
+
+    /// <summary>
+    /// The game saves which furniture is switched on, but not the sleep that switched the Heated Bed on. Loaded as it
+    /// is, a bed saved in the middle of a sleep would stay on with nobody in it, so the save says it is off. The save
+    /// holds its own copy of the list, so the bed in use now stays on.
+    /// </summary>
+    private static void SaveSwitchedOff(SaveChildData __0)
+    {
+        try
+        {
+            var agents = GameSingleton.Existing<BattleLogicWorld>()?._AgentManager;
+            var states = __0?.Power?.ConsumerStates;
+
+            if (agents == null || states == null) return;
+
+            foreach (var kind in BedRows.All)
+            {
+                if (!kind.IsHeated || agents.GetFurnituresByConfigId(kind.Ids.Furniture) is not { } beds) continue;
+
+                for (var i = 0; i < beds.Count; i++)
+                    if (states.ContainsKey(beds[i].InstanceId)) states[beds[i].InstanceId] = false;
+            }
+        }
+        catch (Exception ex)
+        {
+            _hooks?.Fail("saving the Heated Bed switched off", ex);
         }
     }
 

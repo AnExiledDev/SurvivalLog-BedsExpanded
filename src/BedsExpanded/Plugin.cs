@@ -15,7 +15,7 @@ namespace BedsExpanded;
 public sealed class Plugin : BasePlugin
 {
     internal const string Guid = "com.dev.survivallog.bedsexpanded";
-    private const string Version = "0.1.0";
+    private const string Version = "0.2.0";
 
     /// <summary>Exiled's Toolkit: applies each setting as soon as it changes, and reads the game's singletons safely.</summary>
     private const string ToolkitGuid = "com.dev.survivallog.exiledtoolkit";
@@ -99,14 +99,14 @@ public sealed class Plugin : BasePlugin
             : null;
         var power = kind.IsHeated
             ? Config.Bind(section, "PowerCost", defaults.PowerCost, new ConfigDescription(
-                $"Power the {name} draws while it is switched on. The Electric Heater draws 8.\n" +
-                $"{chinese}开启时的耗电量。电暖器耗电 8。",
+                $"Power the {name} draws while someone sleeps or naps in it. The rest of the time it draws nothing. The Electric Heater draws 8.\n" +
+                $"{chinese}有人睡觉或小睡时的耗电量，没人用时不耗电。电暖器耗电 8。",
                 new AcceptableValueRange<int>(0, 50)))
             : null;
         var heat = kind.IsHeated
             ? Config.Bind(section, "HeatOutput", defaults.HeatOutput, new ConfigDescription(
-                $"How much the {name} warms its room while it is switched on and has power. The Electric Heater gives 1 and the Air Conditioner 2. Heaters in the same room add up.\n" +
-                $"{chinese}通电并开启时为所在房间升温多少。电暖器是 1，空调是 2。同一房间的供暖效果会叠加。",
+                $"How much the {name} warms its room while someone sleeps or naps in it and it has power. The Electric Heater gives 1 and the Air Conditioner 2. Heaters in the same room add up.\n" +
+                $"{chinese}通电且有人睡觉或小睡时，为所在房间升温多少。电暖器是 1，空调是 2。同一房间的供暖效果会叠加。",
                 new AcceptableValueRange<int>(0, 10)))
             : null;
         var materials = Config.Bind(section, BedChoices.MaterialsKey, defaults.Materials, new ConfigDescription(

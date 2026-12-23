@@ -3,7 +3,7 @@
 Adds three new beds to Survival Log. Each one is good at something different.
 
 - **Memory Foam Bed**: gives the most Stamina of any bed.
-- **Heated Bed**: warms its room while it's switched on and has power.
+- **Heated Bed**: warms its room while someone sleeps in it.
 - **Canopy Bed**: gives Morale when you sleep the full 6 hours.
 
 Each bed goes where a Wooden Bed goes and has its own model and icon. You can craft one in any of the game's 8 colors, or dye it later like other furniture. The color goes on the Memory Foam Bed's duvet, the Heated Bed's quilt and the Canopy Bed's curtains.
@@ -18,12 +18,12 @@ These are the numbers with the default settings, before talents and buffs. You c
 | Iron Single Bed | 77 Stamina | 19.8 Stamina | |
 | Wooden Bed | 87.5 Stamina | 22.5 Stamina | |
 | Memory Foam Bed | 105 Stamina | 27 Stamina | |
-| Heated Bed | 87.5 Stamina | 22.5 Stamina | Warms the room like an Electric Heater and draws 8 power |
-| Canopy Bed | 87.5 Stamina | 22.5 Stamina | 10 Morale after a full sleep |
+| Heated Bed | 96.25 Stamina | 24.75 Stamina | Warms the room like an Electric Heater and draws 8 power while in use |
+| Canopy Bed | 96.25 Stamina | 24.75 Stamina | 20 Morale after a full sleep |
 
 - A sleep ends early once your Stamina is full, so you only get the whole amount if you go to bed tired enough.
 - Waking early or taking a nap in the Canopy Bed gives no extra Morale.
-- The Heated Bed has the Electric Heater's buttons: Warm up, Turn On and Turn Off. You can sleep in it without power, but it won't warm the room.
+- The Heated Bed turns itself on when someone sleeps or naps in it and off when they get up. It draws no power the rest of the time. You can sleep in it without power, but it won't warm the room.
 
 ## Getting them
 

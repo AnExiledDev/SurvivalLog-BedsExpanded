@@ -1,3 +1,4 @@
 # Game versions each version of Beds Expanded is known to work on.
 # mod version = game versions, separated by commas
 0.1.0 = 1.2.24806
+0.2.0 = 1.2.24806
