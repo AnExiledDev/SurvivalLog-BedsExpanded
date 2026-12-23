@@ -67,7 +67,9 @@ Then delete `BedsExpanded.dll` from the `BepInEx\plugins` folder. To remove its 
 
 ## Install
 
-Install Exiled's Toolkit. Then download `BedsExpanded-x.y.z.zip` from the [latest release](https://github.com/AnExiledDev/SurvivalLog-BedsExpanded/releases/latest), and extract it into the game folder (the folder with `SurvivalLog.exe`). It puts `BedsExpanded.dll` in `BepInEx/plugins`.
+1. Install the [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12) (if no other mods were installed before, start the game once so BepInEx finishes setup, then quit).
+2. Install Exiled's Toolkit. Download `ExiledToolkit-x.y.z.zip` from [its latest release](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit/releases/latest) or from [Nexus Mods](https://www.nexusmods.com/survivallog/mods/61), and extract it into the game folder (the folder with `SurvivalLog.exe`).
+3. Download `BedsExpanded-x.y.z.zip` from the [latest release](https://github.com/AnExiledDev/SurvivalLog-BedsExpanded/releases/latest) or from [Nexus Mods](https://www.nexusmods.com/survivallog/mods/171), and extract it into the game folder too. It puts `BedsExpanded.dll` in `BepInEx/plugins`.
 
 ## Configuration
 
