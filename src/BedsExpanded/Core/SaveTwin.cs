@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 
 namespace BedsExpanded.Core;
 
@@ -79,4 +80,11 @@ public static class SaveTwin
 
         return false;
     }
+
+    /// <summary>
+    /// The beds a save may turn back into: all but <paramref name="skipped"/>, the ones whose rows could not be added.
+    /// Those stay the Wooden Beds they were saved as, because the game cannot create a furniture it has no row for.
+    /// </summary>
+    public static IReadOnlyList<BedKind> Loadable(IReadOnlyList<BedKind> kinds, IReadOnlyCollection<BedKind> skipped) =>
+        skipped.Count == 0 ? kinds : kinds.Where(kind => !skipped.Contains(kind)).ToList();
 }

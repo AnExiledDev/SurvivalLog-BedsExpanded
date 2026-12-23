@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1
+
+- The Canopy Bed no longer gives its Morale when a sleep ends early, such as when your Stamina fills up.
+- If a bed can't be added to the game, for example after a game update, any you own load as Wooden Beds. Before, they could stop the save from loading. A bed that loads this way stays a Wooden Bed once you save.
+
 ## 0.2.0
 
 - The Heated Bed now runs only while someone sleeps or naps in it. It turns itself on and off, and draws no power the rest of the time.

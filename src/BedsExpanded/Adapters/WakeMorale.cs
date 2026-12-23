@@ -7,9 +7,10 @@ using BedsExpanded.Core;
 namespace BedsExpanded.Adapters;
 
 /// <summary>
-/// Gives Morale after a full sleep in a bed that has it. The game ends a full sleep by giving its Vim and Vigor buff
-/// (AE_AddAttackerBuff.Run) at the last step of the sleep's effect, which waking early never reaches, so the Morale is
-/// given right there. The target was checked in GameAssembly.dll: no relative jump or call in its first 14 bytes.
+/// Gives Morale after a full sleep in a bed that has it. The last step of a sleep's effect gives its Vim and Vigor
+/// buff (AE_AddAttackerBuff.Run), so the Morale is given right there. The game also runs that step when Stamina fills
+/// early, and so does a mod that wakes the player, so the sleep's own timer is checked first (see
+/// <see cref="FullSleep"/>). The target was checked in GameAssembly.dll: no relative jump or call in its first 14 bytes.
 /// </summary>
 internal static class WakeMorale
 {
@@ -27,6 +28,7 @@ internal static class WakeMorale
         {
             if (__0 == null || EffectBtArgsExtension.GetComponent<EffectConfigArgs>(__0) is not { Config: { } effect }) return;
             if (BedRows.OfSleepEffect(effect.ID) is not { GivesMorale: true } kind) return;
+            if (!FullSleep.IsFull(__0.MaxLifeDuration, __0.CurLifeDuration)) return;
 
             var morale = CurrentSettings.Of(kind).WakeMorale;
 

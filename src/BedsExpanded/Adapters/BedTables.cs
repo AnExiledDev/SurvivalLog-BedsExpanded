@@ -26,6 +26,9 @@ internal sealed class BedTables
     // The six row tables, the shop lists, the two languages and the language pack.
     private const int Watched = 10;
 
+    /// <summary>The beds the last write could not add to the game's tables. Empty before the first write.</summary>
+    public static IReadOnlyCollection<BedKind> Skipped { get; private set; } = Array.Empty<BedKind>();
+
     private readonly Action<string> _log;
     private readonly IntPtr[] _seen = new IntPtr[Watched];
     private readonly IntPtr[] _applied = new IntPtr[Watched];
@@ -113,6 +116,7 @@ internal sealed class BedTables
         foreach (var table in new[] { Table.Func, Table.Action, Table.Effect })
             views[table].Keep(id, before, _ours);
 
+        var skippedKinds = new List<BedKind>();
         var written = new List<(BedKind Kind, BedSettings Settings, int[] Materials)>();
         var items = tables.Items!;
         var recipes = tables.Recipes!;
@@ -135,6 +139,9 @@ internal sealed class BedTables
             {
                 foreach (var reason in problems) _log($"cannot add the {kind.Name}: {reason}");
 
+                _log($"any {kind.Name} in a save loads as a Wooden Bed, and stays one once you save");
+                skippedKinds.Add(kind);
+
                 continue;
             }
 
@@ -149,6 +156,8 @@ internal sealed class BedTables
             WriteDyed(kind, materials, views, recipes, text);
             written.Add((kind, wanted, materials));
         }
+
+        Skipped = skippedKinds;
 
         if (written.Count == 0) return;
 

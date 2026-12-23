@@ -116,4 +116,29 @@ public class SaveTwinTests
         Assert.Equal(60009, save.AgentConfigId);
         Assert.Null(save.Name);
     }
+
+    // A bed whose rows could not be added has no furniture row, and a save holding its id would not load.
+    [Fact]
+    public void ABedTheGameHasNoRowsForLoadsAsAWoodenBed()
+    {
+        var skipped = Kind("Canopy");
+        var save = Placed(skipped);
+
+        SaveTwin.ToStock(ref save, Kinds);
+
+        Assert.False(SaveTwin.FromStock(ref save, SaveTwin.Loadable(Kinds, new[] { skipped })));
+        Assert.Equal(20001, save.AgentConfigId);
+    }
+
+    [Fact]
+    public void OneSkippedBedLeavesTheOthersLoading()
+    {
+        var kind = Kind("Foam");
+        var save = Placed(kind);
+
+        SaveTwin.ToStock(ref save, Kinds);
+
+        Assert.True(SaveTwin.FromStock(ref save, SaveTwin.Loadable(Kinds, new[] { Kind("Canopy") })));
+        Assert.Equal(kind.Ids.Furniture, save.AgentConfigId);
+    }
 }
