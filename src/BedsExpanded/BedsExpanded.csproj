@@ -41,6 +41,7 @@
     <EmbeddedResource Include="..\..\assets\UI_Item_Icon_Bed_Heated_Dye.png" LogicalName="UI_Item_Icon_Bed_Heated_Dye.png" />
     <EmbeddedResource Include="..\..\assets\UI_Item_Icon_Bed_Canopy.png" LogicalName="UI_Item_Icon_Bed_Canopy.png" />
     <EmbeddedResource Include="..\..\assets\UI_Item_Icon_Bed_Canopy_Dye.png" LogicalName="UI_Item_Icon_Bed_Canopy_Dye.png" />
+    <EmbeddedResource Include="translations\*.json" LogicalName="BedsExpanded.translations.%(Filename)%(Extension)" />
   </ItemGroup>
 
   <!-- What the Mod Manager's Mods screen shows about this mod. -->

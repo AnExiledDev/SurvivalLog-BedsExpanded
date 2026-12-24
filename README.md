@@ -25,6 +25,8 @@ These are the numbers with the default settings, before talents and buffs. You c
 - Waking early or taking a nap in the Canopy Bed gives no extra Morale.
 - The Heated Bed turns itself on when someone sleeps or naps in it and off when they get up. It draws no power the rest of the time. You can sleep in it without power, but it won't warm the room.
 
+The mod comes in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The beds' names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's `Language` setting.
+
 ## Getting them
 
 - **Craft them** at the workbench. Each recipe shows once you reach its Production level.

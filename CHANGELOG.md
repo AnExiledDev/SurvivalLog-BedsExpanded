@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2
+
+- Now in Korean, Japanese, Russian and French too. These are machine translations. They need Exiled's Toolkit 0.47.0 or later.
+
 ## 0.2.1
 
 - The Canopy Bed no longer gives its Morale when a sleep ends early, such as when your Stamina fills up.

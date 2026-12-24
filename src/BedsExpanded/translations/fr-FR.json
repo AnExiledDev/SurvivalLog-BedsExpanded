@@ -1,0 +1,304 @@
+{
+  "format": 1,
+  "language": "fr-FR",
+  "name": "Français",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "BedsExpanded.Texts.Package": {
+      "en": "{0} Package",
+      "zh": "{0}包裹",
+      "text": "Colis : {0}"
+    },
+    "BedsExpanded.Texts.DyedPackage": {
+      "en": "{0} {1} Package",
+      "zh": "{0}{1}包裹",
+      "text": "Colis : {1} ({0})"
+    },
+    "BedsExpanded.Texts.Unpack": {
+      "en": "Unpack {0}",
+      "zh": "拆封 {0}",
+      "text": "Déballer : {0}"
+    },
+    "BedsExpanded.Texts.Unpacking": {
+      "en": "Unpacking {0}...",
+      "zh": "拆封 {0}中…",
+      "text": "Déballage : {0}..."
+    },
+    "BedsExpanded.Texts.Foam.Name": {
+      "en": "Memory Foam Bed",
+      "zh": "记忆棉床",
+      "text": "Lit à mémoire de forme"
+    },
+    "BedsExpanded.Texts.Foam.Description": {
+      "en": "A thick memory foam mattress on a padded frame. The best sleep you can get.",
+      "zh": "厚实的记忆棉床垫配软包床架，睡得最好的一张床。",
+      "text": "Un épais matelas à mémoire de forme sur un cadre rembourré. On ne dort mieux nulle part."
+    },
+    "BedsExpanded.Texts.Heated.Name": {
+      "en": "Heated Bed",
+      "zh": "电热床",
+      "text": "Lit chauffant"
+    },
+    "BedsExpanded.Texts.Heated.Description": {
+      "en": "A steel bed with an electric blanket and a radiator for a headboard. Warms the room while someone sleeps in it, as long as there is power.",
+      "zh": "铁架床，配有电热毯，床头就是一组暖气片。通电时，有人睡在上面就会给房间供暖。",
+      "text": "Un lit en acier avec une couverture chauffante et un radiateur en guise de tête de lit. Tant qu'il y a de l'énergie, il chauffe la pièce quand quelqu'un dort dedans."
+    },
+    "BedsExpanded.Texts.Canopy.Name": {
+      "en": "Canopy Bed",
+      "zh": "四柱床",
+      "text": "Lit à baldaquin"
+    },
+    "BedsExpanded.Texts.Canopy.Description": {
+      "en": "A wooden four-poster bed with heavy curtains. A full night's sleep in it lifts your Morale.",
+      "zh": "挂着厚帘子的实木四柱床。睡满一觉能提升心态。",
+      "text": "Un lit en bois à quatre colonnes avec d'épais rideaux. Une nuit complète dedans remonte le moral."
+    },
+    "BedsExpanded.Texts.DyeColours.SageGreen": {
+      "en": "Sage Green",
+      "zh": "鼠尾草绿",
+      "text": "Vert sauge"
+    },
+    "BedsExpanded.Texts.DyeColours.Terracotta": {
+      "en": "Terracotta",
+      "zh": "陶土橙",
+      "text": "Terre cuite"
+    },
+    "BedsExpanded.Texts.DyeColours.CreamYellow": {
+      "en": "Cream Yellow",
+      "zh": "奶油黄",
+      "text": "Jaune crème"
+    },
+    "BedsExpanded.Texts.DyeColours.DuskBlue": {
+      "en": "Dusk Blue",
+      "zh": "暮蓝",
+      "text": "Bleu crépuscule"
+    },
+    "BedsExpanded.Texts.DyeColours.CherryBlossom": {
+      "en": "Cherry Blossom",
+      "zh": "樱花粉",
+      "text": "Fleur de cerisier"
+    },
+    "BedsExpanded.Texts.DyeColours.OatWhite": {
+      "en": "Oat White",
+      "zh": "燕麦白",
+      "text": "Blanc avoine"
+    },
+    "BedsExpanded.Texts.DyeColours.MistPurple": {
+      "en": "Mist Purple",
+      "zh": "雾紫",
+      "text": "Violet brume"
+    },
+    "BedsExpanded.Texts.DyeColours.OchreRed": {
+      "en": "Ochre Red",
+      "zh": "赭红",
+      "text": "Rouge ocre"
+    },
+    "BedsExpanded.Texts.ListProblems.Empty": {
+      "en": "it lists no materials",
+      "zh": "清单里没有材料",
+      "text": "elle ne contient aucun matériau"
+    },
+    "BedsExpanded.Texts.ListProblems.NotAPair": {
+      "en": "'{0}' is not written as item id:count",
+      "zh": "「{0}」没有写成「物品编号:数量」",
+      "text": "« {0} » n'est pas écrit id d'objet:nombre"
+    },
+    "BedsExpanded.Texts.ListProblems.OutOfRange": {
+      "en": "'{0}' needs an item id above 0 and a count from 1 to {1}",
+      "zh": "「{0}」的物品编号要大于 0，数量要在 1 到 {1} 之间",
+      "text": "« {0} » demande un id d'objet au-dessus de 0 et un nombre de 1 à {1}"
+    },
+    "BedsExpanded.Texts.ListProblems.TooManyOfOne": {
+      "en": "item {0} is listed {1} times, more than {2}",
+      "zh": "物品 {0} 一共列了 {1} 个，超过了 {2} 个",
+      "text": "l'objet {0} y est {1} fois, plus que {2}"
+    },
+    "BedsExpanded.Texts.ListProblems.TooManyKinds": {
+      "en": "it lists {0} different materials, more than the {1} a recipe can show",
+      "zh": "清单里有 {0} 种材料，超过了配方能显示的 {1} 种",
+      "text": "elle contient {0} matériaux différents, plus que les {1} qu'une recette peut afficher"
+    },
+    "BedsExpanded.Texts.MaterialsNotes.Empty": {
+      "en": "The list is empty, so the bed keeps its default materials.",
+      "zh": "材料清单是空的，这张床会改用默认材料。",
+      "text": "La liste est vide. Ce lit garde donc ses matériaux par défaut."
+    },
+    "BedsExpanded.Texts.MaterialsNotes.Unreadable": {
+      "en": "The list cannot be read ({0}), so the bed keeps its default materials.",
+      "zh": "这份清单无法读取（{0}），这张床会改用默认材料。",
+      "text": "La liste est illisible ({0}). Ce lit garde donc ses matériaux par défaut."
+    },
+    "BedsExpanded.Texts.MaterialsNotes.NoSuchItem": {
+      "en": "The game has no item {0}, so the bed keeps its default materials.",
+      "zh": "游戏里没有物品 {0}，这张床会改用默认材料。",
+      "text": "Le jeu n'a pas d'objet {0}. Ce lit garde donc ses matériaux par défaut."
+    },
+    "BedsExpanded.Texts.MaterialsNotes.Dye": {
+      "en": "A dye cannot be one of the materials: picking a colour adds one when crafting, so the bed keeps its default materials.",
+      "zh": "染料不能作为材料：制作时选颜色会自动加上一份。这张床会改用默认材料。",
+      "text": "Une teinture ne peut pas être un matériau : choisir une couleur en ajoute une à la fabrication. Ce lit garde donc ses matériaux par défaut."
+    },
+    "BedsExpanded.Texts.MaterialsNotes.RecipeUses": {
+      "en": "The game's {0} recipe takes exactly these materials. Two recipes cannot take the same materials, so this bed keeps its default materials.",
+      "zh": "游戏里{0}的配方用的正是这些材料。两个配方不能用完全相同的材料，这张床会改用默认材料。",
+      "text": "La recette « {0} » du jeu utilise exactement ces matériaux. Deux recettes ne peuvent pas avoir les mêmes matériaux. Ce lit garde donc ses matériaux par défaut."
+    },
+    "BedsExpanded.Texts.MaterialsNotes.SomeRecipeUses": {
+      "en": "A recipe the game already has takes exactly these materials. Two recipes cannot take the same materials, so this bed keeps its default materials.",
+      "zh": "游戏里已有配方用的正是这些材料。两个配方不能用完全相同的材料，这张床会改用默认材料。",
+      "text": "Une recette déjà présente dans le jeu utilise exactement ces matériaux. Deux recettes ne peuvent pas avoir les mêmes matériaux. Ce lit garde donc ses matériaux par défaut."
+    },
+    "BedsExpanded.Texts.MaterialsNotes.OtherDefault": {
+      "en": "These are the {0}'s default materials, which it keeps in case its own list cannot be used. Two recipes cannot take the same materials, so this bed keeps its default materials.",
+      "zh": "这是{0}的默认材料，要留给它备用。两个配方不能用完全相同的材料，这张床会改用默认材料。",
+      "text": "Ce sont les matériaux par défaut de « {0} », gardés au cas où sa propre liste serait inutilisable. Deux recettes ne peuvent pas avoir les mêmes matériaux. Ce lit garde donc ses matériaux par défaut."
+    },
+    "BedsExpanded.Texts.MaterialsNotes.OtherUses": {
+      "en": "The {0} already takes exactly these materials. Two recipes cannot take the same materials, so this bed keeps its default materials.",
+      "zh": "{0}已经用了完全相同的材料。两个配方不能用完全相同的材料，这张床会改用默认材料。",
+      "text": "« {0} » utilise déjà exactement ces matériaux. Deux recettes ne peuvent pas avoir les mêmes matériaux. Ce lit garde donc ses matériaux par défaut."
+    },
+    "BedsExpanded.Texts.ReturnsNotes.Unreadable": {
+      "en": "The list cannot be read ({0}), so taking the bed down gives back its Return percent share.",
+      "zh": "这份清单无法读取（{0}），拆除时改按「Return percent」返还。",
+      "text": "La liste est illisible ({0}). Démonter le lit rend donc la part de Return percent."
+    },
+    "BedsExpanded.Texts.ReturnsNotes.NoSuchItem": {
+      "en": "The game has no item {0}, so taking the bed down gives back its Return percent share.",
+      "zh": "游戏里没有物品 {0}，拆除时改按「Return percent」返还。",
+      "text": "Le jeu n'a pas d'objet {0}. Démonter le lit rend donc la part de Return percent."
+    },
+    "BedsExpanded.Texts.ReturnsNotes.Blank": {
+      "en": "Follows Return percent: {0}% of the materials.",
+      "zh": "按「Return percent」返还材料的 {0}%。",
+      "text": "Suit Return percent : {0} % des matériaux."
+    },
+    "BedsExpanded.about.Name": {
+      "en": "Beds Expanded",
+      "zh": "新床扩展",
+      "text": "Beds Expanded"
+    },
+    "BedsExpanded.about.Description": {
+      "en": "Adds three beds: a Memory Foam Bed that gives the most Stamina, a Heated Bed that warms the room, and a Canopy Bed that gives Morale after a full sleep.",
+      "zh": "新增三张床：恢复体力最多的记忆棉床、能给房间供暖的电热床，以及睡满一觉会增加心态的四柱床。",
+      "text": "Ajoute trois lits : un lit à mémoire de forme qui donne le plus d'endurance, un lit chauffant qui réchauffe la pièce et un lit à baldaquin qui donne du moral après un sommeil complet."
+    },
+    "BedsExpanded.config.Uninstall.UninstallPrep": {
+      "en": "Turn this on before you remove Beds Expanded, then load your save. Every package of the mod's beds becomes a Wooden Bed Package, in your bags, in storage, on the floor and anywhere else in the save, and the shops stop selling the beds. Beds you have placed or packed up are always saved as Wooden Beds, so they are already safe. Then save the game, quit, and remove BedsExpanded.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.",
+      "zh": "移除新床扩展模组之前请先打开此项，然后读取存档。背包、储物、地上以及存档里其他地方的新床包裹都会变成实木床包裹，商店也不再出售新床。已摆放和已打包的新床本来就按实木床保存，不受影响。然后存档、退出游戏，再删除 BedsExpanded.dll。改了哪些东西写在 LogOutput.log 里。再关掉此项，包裹也不会变回来。",
+      "text": "Activez ceci avant de retirer Beds Expanded, puis chargez votre sauvegarde. Chaque colis de lit du mod devient un colis de lit en bois, dans vos sacs, vos rangements, par terre ou ailleurs dans la sauvegarde, et les boutiques ne vendent plus ces lits. Les lits que vous avez posés ou remballés sont toujours enregistrés comme lits en bois : rien à faire. Ensuite, enregistrez la partie, quittez et supprimez BedsExpanded.dll. LogOutput.log liste ce qui a changé. Désactiver ceci ne rend pas les colis d'avant."
+    },
+    "BedsExpanded.config.Dismantle.ReturnPercent": {
+      "en": "How much of its materials a bed gives back when you take it down, as a percent of its recipe. 50 is about half, like other furniture in the game. 0 gives nothing back and 100 gives back everything. The total is rounded down, but it is always at least one item unless this is 0. A bed whose Returns list is filled in gives back that list instead.",
+      "zh": "拆除新床时返还多少材料，按配方的百分比计。50 约为一半，和普通家具一样。0 什么都不返还，100 全部返还。总数向下取整，但只要不是 0，至少返还一件。填了 Returns 清单的床按清单返还。",
+      "text": "Part des matériaux qu'un lit rend quand vous le démontez, en pourcentage de sa recette. 50 en rend environ la moitié, comme les autres meubles du jeu. 0 ne rend rien et 100 rend tout. Le total est arrondi vers le bas, mais il y a toujours au moins un objet, sauf à 0. Un lit dont la liste Returns est remplie rend cette liste à la place."
+    },
+    "BedsExpanded.config.FoamBed.Recovery": {
+      "en": "How much Stamina sleeping or napping in the Memory Foam Bed gives, next to the plain Bed. 1 is the same as the plain Bed, 1.1 the Iron Single Bed and 1.25 the Wooden Bed. Applies from the next time you lie down.",
+      "zh": "在记忆棉床上睡觉或小睡恢复多少体力，以普通的床为准。1 和普通的床一样，1.1 是单人铁床，1.25 是实木床。下次躺下时生效。",
+      "text": "Endurance que donne le sommeil ou une sieste dans le lit à mémoire de forme, par rapport au lit ordinaire. 1 équivaut au lit ordinaire, 1.1 au lit simple en fer et 1.25 au lit en bois. S'applique dès la prochaine fois que vous vous couchez."
+    },
+    "BedsExpanded.config.FoamBed.Materials": {
+      "en": "What crafting a Memory Foam Bed Package takes, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作记忆棉床包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis de lit à mémoire de forme, écrit en paires id d'objet:nombre séparées par des virgules. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu, teinture ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "BedsExpanded.config.FoamBed.Returns": {
+      "en": "What a Memory Foam Bed gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the bed gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除记忆棉床时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "Ce que rend le lit à mémoire de forme quand vous le démontez. S'écrit comme Materials. Laissé vide, il rend la part de ses matériaux fixée par ReturnPercent (sous Dismantle). none ne rend rien. Une liste rend exactement ce qu'elle indique, et tous les objets sont possibles. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Si la liste est illisible ou cite un objet qui n'existe pas, le lit rend la part ReturnPercent à la place, et LogOutput.log dit pourquoi."
+    },
+    "BedsExpanded.config.FoamBed.CraftLevel": {
+      "en": "The Production level you need to craft the Memory Foam Bed. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作记忆棉床需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "Niveau de Production requis pour fabriquer le lit à mémoire de forme. Sa recette apparaît à l'établi dès que vous l'atteignez."
+    },
+    "BedsExpanded.config.FoamBed.ShopPrice": {
+      "en": "What the furniture shops ask for a Memory Foam Bed before the disaster. The Wooden Bed costs 80 there.",
+      "zh": "灾难前家具店卖记忆棉床的价格。实木床在那里卖 80。",
+      "text": "Prix demandé par les boutiques de meubles pour un lit à mémoire de forme avant la catastrophe. Le lit en bois y coûte 80."
+    },
+    "BedsExpanded.config.FoamBed.ShopStock": {
+      "en": "How many Memory Foam Beds each furniture shop has for sale before the disaster. These are the shops that sell the Wooden Bed. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Beds you already bought stay yours.",
+      "zh": "灾难前每家家具店有几张记忆棉床出售，也就是出售实木床的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "Nombre de lits à mémoire de forme en vente dans chaque boutique de meubles avant la catastrophe. Ce sont les boutiques qui vendent le lit en bois. À 0, ils ne sont plus en vente. Si une boutique en a déjà plus, son stock descend à ce nombre. Les lits déjà achetés restent à vous."
+    },
+    "BedsExpanded.config.HeatedBed.Recovery": {
+      "en": "How much Stamina sleeping or napping in the Heated Bed gives, next to the plain Bed. 1 is the same as the plain Bed, 1.1 the Iron Single Bed and 1.25 the Wooden Bed. Applies from the next time you lie down.",
+      "zh": "在电热床上睡觉或小睡恢复多少体力，以普通的床为准。1 和普通的床一样，1.1 是单人铁床，1.25 是实木床。下次躺下时生效。",
+      "text": "Endurance que donne le sommeil ou une sieste dans le lit chauffant, par rapport au lit ordinaire. 1 équivaut au lit ordinaire, 1.1 au lit simple en fer et 1.25 au lit en bois. S'applique dès la prochaine fois que vous vous couchez."
+    },
+    "BedsExpanded.config.HeatedBed.PowerCost": {
+      "en": "Power the Heated Bed draws while someone sleeps or naps in it. The rest of the time it draws nothing. The Electric Heater draws 8.",
+      "zh": "电热床有人睡觉或小睡时的耗电量，没人用时不耗电。电暖器耗电 8。",
+      "text": "Énergie que le lit chauffant consomme pendant que quelqu'un y dort ou y fait la sieste. Le reste du temps, il ne consomme rien. Le radiateur électrique consomme 8."
+    },
+    "BedsExpanded.config.HeatedBed.HeatOutput": {
+      "en": "How much the Heated Bed warms its room while someone sleeps or naps in it and it has power. The Electric Heater gives 1 and the Air Conditioner 2. Heaters in the same room add up.",
+      "zh": "电热床通电且有人睡觉或小睡时，为所在房间升温多少。电暖器是 1，空调是 2。同一房间的供暖效果会叠加。",
+      "text": "Chaleur que le lit chauffant apporte à la pièce quand quelqu'un dort ou fait la sieste dedans et qu'il a de l'énergie. Le radiateur électrique donne 1 et le climatiseur 2. Les chauffages d'une même pièce s'additionnent."
+    },
+    "BedsExpanded.config.HeatedBed.Materials": {
+      "en": "What crafting a Heated Bed Package takes, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作电热床包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis de lit chauffant, écrit en paires id d'objet:nombre séparées par des virgules. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu, teinture ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "BedsExpanded.config.HeatedBed.Returns": {
+      "en": "What a Heated Bed gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the bed gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除电热床时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "Ce que rend le lit chauffant quand vous le démontez. S'écrit comme Materials. Laissé vide, il rend la part de ses matériaux fixée par ReturnPercent (sous Dismantle). none ne rend rien. Une liste rend exactement ce qu'elle indique, et tous les objets sont possibles. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Si la liste est illisible ou cite un objet qui n'existe pas, le lit rend la part ReturnPercent à la place, et LogOutput.log dit pourquoi."
+    },
+    "BedsExpanded.config.HeatedBed.CraftLevel": {
+      "en": "The Production level you need to craft the Heated Bed. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作电热床需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "Niveau de Production requis pour fabriquer le lit chauffant. Sa recette apparaît à l'établi dès que vous l'atteignez."
+    },
+    "BedsExpanded.config.HeatedBed.ShopPrice": {
+      "en": "What the furniture shops ask for a Heated Bed before the disaster. The Wooden Bed costs 80 there.",
+      "zh": "灾难前家具店卖电热床的价格。实木床在那里卖 80。",
+      "text": "Prix demandé par les boutiques de meubles pour un lit chauffant avant la catastrophe. Le lit en bois y coûte 80."
+    },
+    "BedsExpanded.config.HeatedBed.ShopStock": {
+      "en": "How many Heated Beds each furniture shop has for sale before the disaster. These are the shops that sell the Wooden Bed. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Beds you already bought stay yours.",
+      "zh": "灾难前每家家具店有几张电热床出售，也就是出售实木床的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "Nombre de lits chauffants en vente dans chaque boutique de meubles avant la catastrophe. Ce sont les boutiques qui vendent le lit en bois. À 0, ils ne sont plus en vente. Si une boutique en a déjà plus, son stock descend à ce nombre. Les lits déjà achetés restent à vous."
+    },
+    "BedsExpanded.config.CanopyBed.Recovery": {
+      "en": "How much Stamina sleeping or napping in the Canopy Bed gives, next to the plain Bed. 1 is the same as the plain Bed, 1.1 the Iron Single Bed and 1.25 the Wooden Bed. Applies from the next time you lie down.",
+      "zh": "在四柱床上睡觉或小睡恢复多少体力，以普通的床为准。1 和普通的床一样，1.1 是单人铁床，1.25 是实木床。下次躺下时生效。",
+      "text": "Endurance que donne le sommeil ou une sieste dans le lit à baldaquin, par rapport au lit ordinaire. 1 équivaut au lit ordinaire, 1.1 au lit simple en fer et 1.25 au lit en bois. S'applique dès la prochaine fois que vous vous couchez."
+    },
+    "BedsExpanded.config.CanopyBed.WakeMorale": {
+      "en": "How much Morale a full sleep in the Canopy Bed gives. You get it when the sleep runs its full 6 hours. Waking early or taking a nap gives none. 0 turns it off.",
+      "zh": "在四柱床上睡满一觉增加多少心态。要睡满 6 小时才有，提前醒来或小睡没有。0 表示关闭。",
+      "text": "Moral que donne un sommeil complet dans le lit à baldaquin. Il faut dormir les 6 heures en entier. Se réveiller plus tôt ou faire une sieste n'en donne pas. 0 désactive cet effet."
+    },
+    "BedsExpanded.config.CanopyBed.Materials": {
+      "en": "What crafting a Canopy Bed Package takes, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作四柱床包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis de lit à baldaquin, écrit en paires id d'objet:nombre séparées par des virgules. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu, teinture ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "BedsExpanded.config.CanopyBed.Returns": {
+      "en": "What a Canopy Bed gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the bed gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除四柱床时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "Ce que rend le lit à baldaquin quand vous le démontez. S'écrit comme Materials. Laissé vide, il rend la part de ses matériaux fixée par ReturnPercent (sous Dismantle). none ne rend rien. Une liste rend exactement ce qu'elle indique, et tous les objets sont possibles. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Si la liste est illisible ou cite un objet qui n'existe pas, le lit rend la part ReturnPercent à la place, et LogOutput.log dit pourquoi."
+    },
+    "BedsExpanded.config.CanopyBed.CraftLevel": {
+      "en": "The Production level you need to craft the Canopy Bed. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作四柱床需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "Niveau de Production requis pour fabriquer le lit à baldaquin. Sa recette apparaît à l'établi dès que vous l'atteignez."
+    },
+    "BedsExpanded.config.CanopyBed.ShopPrice": {
+      "en": "What the furniture shops ask for a Canopy Bed before the disaster. The Wooden Bed costs 80 there.",
+      "zh": "灾难前家具店卖四柱床的价格。实木床在那里卖 80。",
+      "text": "Prix demandé par les boutiques de meubles pour un lit à baldaquin avant la catastrophe. Le lit en bois y coûte 80."
+    },
+    "BedsExpanded.config.CanopyBed.ShopStock": {
+      "en": "How many Canopy Beds each furniture shop has for sale before the disaster. These are the shops that sell the Wooden Bed. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Beds you already bought stay yours.",
+      "zh": "灾难前每家家具店有几张四柱床出售，也就是出售实木床的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "Nombre de lits à baldaquin en vente dans chaque boutique de meubles avant la catastrophe. Ce sont les boutiques qui vendent le lit en bois. À 0, ils ne sont plus en vente. Si une boutique en a déjà plus, son stock descend à ce nombre. Les lits déjà achetés restent à vous."
+    }
+  }
+}

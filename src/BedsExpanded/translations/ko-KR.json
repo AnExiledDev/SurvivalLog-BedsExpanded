@@ -1,0 +1,304 @@
+{
+  "format": 1,
+  "language": "ko-KR",
+  "name": "한국어",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "BedsExpanded.Texts.Package": {
+      "en": "{0} Package",
+      "zh": "{0}包裹",
+      "text": "{0} 패키지"
+    },
+    "BedsExpanded.Texts.DyedPackage": {
+      "en": "{0} {1} Package",
+      "zh": "{0}{1}包裹",
+      "text": "{0} {1} 패키지"
+    },
+    "BedsExpanded.Texts.Unpack": {
+      "en": "Unpack {0}",
+      "zh": "拆封 {0}",
+      "text": "{0} 풀기"
+    },
+    "BedsExpanded.Texts.Unpacking": {
+      "en": "Unpacking {0}...",
+      "zh": "拆封 {0}中…",
+      "text": "{0} 푸는 중..."
+    },
+    "BedsExpanded.Texts.Foam.Name": {
+      "en": "Memory Foam Bed",
+      "zh": "记忆棉床",
+      "text": "메모리폼 침대"
+    },
+    "BedsExpanded.Texts.Foam.Description": {
+      "en": "A thick memory foam mattress on a padded frame. The best sleep you can get.",
+      "zh": "厚实的记忆棉床垫配软包床架，睡得最好的一张床。",
+      "text": "푹신한 프레임에 두꺼운 메모리폼 매트리스를 얹은 침대입니다. 이보다 더 잘 잘 수는 없습니다."
+    },
+    "BedsExpanded.Texts.Heated.Name": {
+      "en": "Heated Bed",
+      "zh": "电热床",
+      "text": "온열 침대"
+    },
+    "BedsExpanded.Texts.Heated.Description": {
+      "en": "A steel bed with an electric blanket and a radiator for a headboard. Warms the room while someone sleeps in it, as long as there is power.",
+      "zh": "铁架床，配有电热毯，床头就是一组暖气片。通电时，有人睡在上面就会给房间供暖。",
+      "text": "전기담요를 깔고 라디에이터를 머리판으로 단 철제 침대입니다. 전력이 있으면 누군가 자는 동안 방을 따뜻하게 합니다."
+    },
+    "BedsExpanded.Texts.Canopy.Name": {
+      "en": "Canopy Bed",
+      "zh": "四柱床",
+      "text": "캐노피 침대"
+    },
+    "BedsExpanded.Texts.Canopy.Description": {
+      "en": "A wooden four-poster bed with heavy curtains. A full night's sleep in it lifts your Morale.",
+      "zh": "挂着厚帘子的实木四柱床。睡满一觉能提升心态。",
+      "text": "두꺼운 커튼을 드리운 네 기둥 나무 침대입니다. 여기서 푹 자고 나면 사기가 오릅니다."
+    },
+    "BedsExpanded.Texts.DyeColours.SageGreen": {
+      "en": "Sage Green",
+      "zh": "鼠尾草绿",
+      "text": "세이지 그린"
+    },
+    "BedsExpanded.Texts.DyeColours.Terracotta": {
+      "en": "Terracotta",
+      "zh": "陶土橙",
+      "text": "테라코타"
+    },
+    "BedsExpanded.Texts.DyeColours.CreamYellow": {
+      "en": "Cream Yellow",
+      "zh": "奶油黄",
+      "text": "크림 옐로"
+    },
+    "BedsExpanded.Texts.DyeColours.DuskBlue": {
+      "en": "Dusk Blue",
+      "zh": "暮蓝",
+      "text": "더스크 블루"
+    },
+    "BedsExpanded.Texts.DyeColours.CherryBlossom": {
+      "en": "Cherry Blossom",
+      "zh": "樱花粉",
+      "text": "벚꽃색"
+    },
+    "BedsExpanded.Texts.DyeColours.OatWhite": {
+      "en": "Oat White",
+      "zh": "燕麦白",
+      "text": "오트 화이트"
+    },
+    "BedsExpanded.Texts.DyeColours.MistPurple": {
+      "en": "Mist Purple",
+      "zh": "雾紫",
+      "text": "미스트 퍼플"
+    },
+    "BedsExpanded.Texts.DyeColours.OchreRed": {
+      "en": "Ochre Red",
+      "zh": "赭红",
+      "text": "오커 레드"
+    },
+    "BedsExpanded.Texts.ListProblems.Empty": {
+      "en": "it lists no materials",
+      "zh": "清单里没有材料",
+      "text": "목록에 재료가 없습니다"
+    },
+    "BedsExpanded.Texts.ListProblems.NotAPair": {
+      "en": "'{0}' is not written as item id:count",
+      "zh": "「{0}」没有写成「物品编号:数量」",
+      "text": "'{0}'은(는) 아이템 id:개수 형식이 아닙니다"
+    },
+    "BedsExpanded.Texts.ListProblems.OutOfRange": {
+      "en": "'{0}' needs an item id above 0 and a count from 1 to {1}",
+      "zh": "「{0}」的物品编号要大于 0，数量要在 1 到 {1} 之间",
+      "text": "'{0}'의 아이템 id는 0보다 크고 개수는 1부터 {1}까지여야 합니다"
+    },
+    "BedsExpanded.Texts.ListProblems.TooManyOfOne": {
+      "en": "item {0} is listed {1} times, more than {2}",
+      "zh": "物品 {0} 一共列了 {1} 个，超过了 {2} 个",
+      "text": "아이템 {0}이(가) {1}개 들어 있어 최대 {2}개를 넘습니다"
+    },
+    "BedsExpanded.Texts.ListProblems.TooManyKinds": {
+      "en": "it lists {0} different materials, more than the {1} a recipe can show",
+      "zh": "清单里有 {0} 种材料，超过了配方能显示的 {1} 种",
+      "text": "재료 종류가 {0}가지라 레시피에 표시할 수 있는 {1}가지를 넘습니다"
+    },
+    "BedsExpanded.Texts.MaterialsNotes.Empty": {
+      "en": "The list is empty, so the bed keeps its default materials.",
+      "zh": "材料清单是空的，这张床会改用默认材料。",
+      "text": "목록이 비어 있습니다. 그래서 이 침대는 기본 재료를 그대로 씁니다."
+    },
+    "BedsExpanded.Texts.MaterialsNotes.Unreadable": {
+      "en": "The list cannot be read ({0}), so the bed keeps its default materials.",
+      "zh": "这份清单无法读取（{0}），这张床会改用默认材料。",
+      "text": "목록을 읽을 수 없습니다({0}). 그래서 이 침대는 기본 재료를 그대로 씁니다."
+    },
+    "BedsExpanded.Texts.MaterialsNotes.NoSuchItem": {
+      "en": "The game has no item {0}, so the bed keeps its default materials.",
+      "zh": "游戏里没有物品 {0}，这张床会改用默认材料。",
+      "text": "게임에 아이템 {0}이(가) 없습니다. 그래서 이 침대는 기본 재료를 그대로 씁니다."
+    },
+    "BedsExpanded.Texts.MaterialsNotes.Dye": {
+      "en": "A dye cannot be one of the materials: picking a colour adds one when crafting, so the bed keeps its default materials.",
+      "zh": "染料不能作为材料：制作时选颜色会自动加上一份。这张床会改用默认材料。",
+      "text": "염료는 재료로 쓸 수 없습니다. 제작할 때 색을 고르면 염료가 하나 추가됩니다. 그래서 이 침대는 기본 재료를 그대로 씁니다."
+    },
+    "BedsExpanded.Texts.MaterialsNotes.RecipeUses": {
+      "en": "The game's {0} recipe takes exactly these materials. Two recipes cannot take the same materials, so this bed keeps its default materials.",
+      "zh": "游戏里{0}的配方用的正是这些材料。两个配方不能用完全相同的材料，这张床会改用默认材料。",
+      "text": "게임의 {0} 레시피가 정확히 이 재료를 씁니다. 두 레시피가 같은 재료를 쓸 수 없습니다. 그래서 이 침대는 기본 재료를 그대로 씁니다."
+    },
+    "BedsExpanded.Texts.MaterialsNotes.SomeRecipeUses": {
+      "en": "A recipe the game already has takes exactly these materials. Two recipes cannot take the same materials, so this bed keeps its default materials.",
+      "zh": "游戏里已有配方用的正是这些材料。两个配方不能用完全相同的材料，这张床会改用默认材料。",
+      "text": "게임에 이미 있는 레시피가 정확히 이 재료를 씁니다. 두 레시피가 같은 재료를 쓸 수 없습니다. 그래서 이 침대는 기본 재료를 그대로 씁니다."
+    },
+    "BedsExpanded.Texts.MaterialsNotes.OtherDefault": {
+      "en": "These are the {0}'s default materials, which it keeps in case its own list cannot be used. Two recipes cannot take the same materials, so this bed keeps its default materials.",
+      "zh": "这是{0}的默认材料，要留给它备用。两个配方不能用完全相同的材料，这张床会改用默认材料。",
+      "text": "이것은 {0}의 기본 재료입니다. 자체 목록을 쓸 수 없을 때를 위해 남겨 둡니다. 두 레시피가 같은 재료를 쓸 수 없습니다. 그래서 이 침대는 기본 재료를 그대로 씁니다."
+    },
+    "BedsExpanded.Texts.MaterialsNotes.OtherUses": {
+      "en": "The {0} already takes exactly these materials. Two recipes cannot take the same materials, so this bed keeps its default materials.",
+      "zh": "{0}已经用了完全相同的材料。两个配方不能用完全相同的材料，这张床会改用默认材料。",
+      "text": "{0}이(가) 이미 정확히 이 재료를 씁니다. 두 레시피가 같은 재료를 쓸 수 없습니다. 그래서 이 침대는 기본 재료를 그대로 씁니다."
+    },
+    "BedsExpanded.Texts.ReturnsNotes.Unreadable": {
+      "en": "The list cannot be read ({0}), so taking the bed down gives back its Return percent share.",
+      "zh": "这份清单无法读取（{0}），拆除时改按「Return percent」返还。",
+      "text": "목록을 읽을 수 없습니다({0}). 그래서 침대를 해체하면 Return percent 비율만큼 돌려줍니다."
+    },
+    "BedsExpanded.Texts.ReturnsNotes.NoSuchItem": {
+      "en": "The game has no item {0}, so taking the bed down gives back its Return percent share.",
+      "zh": "游戏里没有物品 {0}，拆除时改按「Return percent」返还。",
+      "text": "게임에 아이템 {0}이(가) 없습니다. 그래서 침대를 해체하면 Return percent 비율만큼 돌려줍니다."
+    },
+    "BedsExpanded.Texts.ReturnsNotes.Blank": {
+      "en": "Follows Return percent: {0}% of the materials.",
+      "zh": "按「Return percent」返还材料的 {0}%。",
+      "text": "Return percent를 따름: 재료의 {0}%."
+    },
+    "BedsExpanded.about.Name": {
+      "en": "Beds Expanded",
+      "zh": "新床扩展",
+      "text": "Beds Expanded"
+    },
+    "BedsExpanded.about.Description": {
+      "en": "Adds three beds: a Memory Foam Bed that gives the most Stamina, a Heated Bed that warms the room, and a Canopy Bed that gives Morale after a full sleep.",
+      "zh": "新增三张床：恢复体力最多的记忆棉床、能给房间供暖的电热床，以及睡满一觉会增加心态的四柱床。",
+      "text": "침대 세 가지를 추가합니다. 스태미나를 가장 많이 주는 메모리폼 침대, 방을 따뜻하게 하는 온열 침대, 푹 자고 나면 사기를 주는 캐노피 침대입니다."
+    },
+    "BedsExpanded.config.Uninstall.UninstallPrep": {
+      "en": "Turn this on before you remove Beds Expanded, then load your save. Every package of the mod's beds becomes a Wooden Bed Package, in your bags, in storage, on the floor and anywhere else in the save, and the shops stop selling the beds. Beds you have placed or packed up are always saved as Wooden Beds, so they are already safe. Then save the game, quit, and remove BedsExpanded.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.",
+      "zh": "移除新床扩展模组之前请先打开此项，然后读取存档。背包、储物、地上以及存档里其他地方的新床包裹都会变成实木床包裹，商店也不再出售新床。已摆放和已打包的新床本来就按实木床保存，不受影响。然后存档、退出游戏，再删除 BedsExpanded.dll。改了哪些东西写在 LogOutput.log 里。再关掉此项，包裹也不会变回来。",
+      "text": "Beds Expanded를 제거하기 전에 켜고 세이브를 불러오세요. 가방, 보관함, 바닥 등 세이브 어디에 있든 이 모드의 침대 패키지가 모두 나무 침대 패키지로 바뀌고, 상점은 이 침대들을 팔지 않습니다. 설치했거나 다시 포장한 침대는 항상 나무 침대로 저장되므로 이미 안전합니다. 그다음 게임을 저장하고 종료한 뒤 BedsExpanded.dll을 삭제하세요. 바뀐 내용은 LogOutput.log에 나옵니다. 다시 꺼도 패키지는 되돌아오지 않습니다."
+    },
+    "BedsExpanded.config.Dismantle.ReturnPercent": {
+      "en": "How much of its materials a bed gives back when you take it down, as a percent of its recipe. 50 is about half, like other furniture in the game. 0 gives nothing back and 100 gives back everything. The total is rounded down, but it is always at least one item unless this is 0. A bed whose Returns list is filled in gives back that list instead.",
+      "zh": "拆除新床时返还多少材料，按配方的百分比计。50 约为一半，和普通家具一样。0 什么都不返还，100 全部返还。总数向下取整，但只要不是 0，至少返还一件。填了 Returns 清单的床按清单返还。",
+      "text": "침대를 해체할 때 재료를 얼마나 돌려줄지 레시피에 대한 퍼센트로 정합니다. 50이면 게임의 다른 가구처럼 절반 정도입니다. 0이면 아무것도 돌려주지 않고, 100이면 전부 돌려줍니다. 합계는 내림하지만, 0이 아니면 항상 최소 1개는 돌려줍니다. Returns 목록을 채운 침대는 대신 그 목록대로 돌려줍니다."
+    },
+    "BedsExpanded.config.FoamBed.Recovery": {
+      "en": "How much Stamina sleeping or napping in the Memory Foam Bed gives, next to the plain Bed. 1 is the same as the plain Bed, 1.1 the Iron Single Bed and 1.25 the Wooden Bed. Applies from the next time you lie down.",
+      "zh": "在记忆棉床上睡觉或小睡恢复多少体力，以普通的床为准。1 和普通的床一样，1.1 是单人铁床，1.25 是实木床。下次躺下时生效。",
+      "text": "메모리폼 침대에서 자거나 낮잠을 잘 때 얻는 스태미나를 일반 침대와 비교한 값입니다. 1은 일반 침대와 같고, 1.1은 철제 싱글 침대, 1.25는 나무 침대와 같습니다. 다음에 누울 때부터 적용됩니다."
+    },
+    "BedsExpanded.config.FoamBed.Materials": {
+      "en": "What crafting a Memory Foam Bed Package takes, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作记忆棉床包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "메모리폼 침대 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 염료, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
+    },
+    "BedsExpanded.config.FoamBed.Returns": {
+      "en": "What a Memory Foam Bed gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the bed gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除记忆棉床时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "메모리폼 침대를 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
+    },
+    "BedsExpanded.config.FoamBed.CraftLevel": {
+      "en": "The Production level you need to craft the Memory Foam Bed. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作记忆棉床需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "메모리폼 침대를 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
+    },
+    "BedsExpanded.config.FoamBed.ShopPrice": {
+      "en": "What the furniture shops ask for a Memory Foam Bed before the disaster. The Wooden Bed costs 80 there.",
+      "zh": "灾难前家具店卖记忆棉床的价格。实木床在那里卖 80。",
+      "text": "재난 전 가구 상점에서 메모리폼 침대를 파는 가격입니다. 그곳의 나무 침대는 80입니다."
+    },
+    "BedsExpanded.config.FoamBed.ShopStock": {
+      "en": "How many Memory Foam Beds each furniture shop has for sale before the disaster. These are the shops that sell the Wooden Bed. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Beds you already bought stay yours.",
+      "zh": "灾难前每家家具店有几张记忆棉床出售，也就是出售实木床的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "재난 전 가구 상점마다 파는 메모리폼 침대의 수입니다. 나무 침대를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 침대는 그대로 남습니다."
+    },
+    "BedsExpanded.config.HeatedBed.Recovery": {
+      "en": "How much Stamina sleeping or napping in the Heated Bed gives, next to the plain Bed. 1 is the same as the plain Bed, 1.1 the Iron Single Bed and 1.25 the Wooden Bed. Applies from the next time you lie down.",
+      "zh": "在电热床上睡觉或小睡恢复多少体力，以普通的床为准。1 和普通的床一样，1.1 是单人铁床，1.25 是实木床。下次躺下时生效。",
+      "text": "온열 침대에서 자거나 낮잠을 잘 때 얻는 스태미나를 일반 침대와 비교한 값입니다. 1은 일반 침대와 같고, 1.1은 철제 싱글 침대, 1.25는 나무 침대와 같습니다. 다음에 누울 때부터 적용됩니다."
+    },
+    "BedsExpanded.config.HeatedBed.PowerCost": {
+      "en": "Power the Heated Bed draws while someone sleeps or naps in it. The rest of the time it draws nothing. The Electric Heater draws 8.",
+      "zh": "电热床有人睡觉或小睡时的耗电量，没人用时不耗电。电暖器耗电 8。",
+      "text": "누군가 온열 침대에서 자거나 낮잠을 자는 동안 쓰는 전력입니다. 그 밖에는 전력을 쓰지 않습니다. 전기 히터는 8을 씁니다."
+    },
+    "BedsExpanded.config.HeatedBed.HeatOutput": {
+      "en": "How much the Heated Bed warms its room while someone sleeps or naps in it and it has power. The Electric Heater gives 1 and the Air Conditioner 2. Heaters in the same room add up.",
+      "zh": "电热床通电且有人睡觉或小睡时，为所在房间升温多少。电暖器是 1，空调是 2。同一房间的供暖效果会叠加。",
+      "text": "전력이 있고 누군가 온열 침대에서 자거나 낮잠을 자는 동안 방을 얼마나 따뜻하게 하는지 정합니다. 전기 히터는 1, 에어컨은 2입니다. 같은 방에 있는 난방기의 효과는 더해집니다."
+    },
+    "BedsExpanded.config.HeatedBed.Materials": {
+      "en": "What crafting a Heated Bed Package takes, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作电热床包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "온열 침대 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 염료, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
+    },
+    "BedsExpanded.config.HeatedBed.Returns": {
+      "en": "What a Heated Bed gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the bed gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除电热床时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "온열 침대를 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
+    },
+    "BedsExpanded.config.HeatedBed.CraftLevel": {
+      "en": "The Production level you need to craft the Heated Bed. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作电热床需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "온열 침대를 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
+    },
+    "BedsExpanded.config.HeatedBed.ShopPrice": {
+      "en": "What the furniture shops ask for a Heated Bed before the disaster. The Wooden Bed costs 80 there.",
+      "zh": "灾难前家具店卖电热床的价格。实木床在那里卖 80。",
+      "text": "재난 전 가구 상점에서 온열 침대를 파는 가격입니다. 그곳의 나무 침대는 80입니다."
+    },
+    "BedsExpanded.config.HeatedBed.ShopStock": {
+      "en": "How many Heated Beds each furniture shop has for sale before the disaster. These are the shops that sell the Wooden Bed. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Beds you already bought stay yours.",
+      "zh": "灾难前每家家具店有几张电热床出售，也就是出售实木床的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "재난 전 가구 상점마다 파는 온열 침대의 수입니다. 나무 침대를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 침대는 그대로 남습니다."
+    },
+    "BedsExpanded.config.CanopyBed.Recovery": {
+      "en": "How much Stamina sleeping or napping in the Canopy Bed gives, next to the plain Bed. 1 is the same as the plain Bed, 1.1 the Iron Single Bed and 1.25 the Wooden Bed. Applies from the next time you lie down.",
+      "zh": "在四柱床上睡觉或小睡恢复多少体力，以普通的床为准。1 和普通的床一样，1.1 是单人铁床，1.25 是实木床。下次躺下时生效。",
+      "text": "캐노피 침대에서 자거나 낮잠을 잘 때 얻는 스태미나를 일반 침대와 비교한 값입니다. 1은 일반 침대와 같고, 1.1은 철제 싱글 침대, 1.25는 나무 침대와 같습니다. 다음에 누울 때부터 적용됩니다."
+    },
+    "BedsExpanded.config.CanopyBed.WakeMorale": {
+      "en": "How much Morale a full sleep in the Canopy Bed gives. You get it when the sleep runs its full 6 hours. Waking early or taking a nap gives none. 0 turns it off.",
+      "zh": "在四柱床上睡满一觉增加多少心态。要睡满 6 小时才有，提前醒来或小睡没有。0 表示关闭。",
+      "text": "캐노피 침대에서 푹 자면 얻는 사기입니다. 6시간을 다 자야 얻습니다. 일찍 깨거나 낮잠을 자면 얻지 못합니다. 0이면 꺼집니다."
+    },
+    "BedsExpanded.config.CanopyBed.Materials": {
+      "en": "What crafting a Canopy Bed Package takes, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作四柱床包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "캐노피 침대 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 염료, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
+    },
+    "BedsExpanded.config.CanopyBed.Returns": {
+      "en": "What a Canopy Bed gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the bed gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除四柱床时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "캐노피 침대를 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
+    },
+    "BedsExpanded.config.CanopyBed.CraftLevel": {
+      "en": "The Production level you need to craft the Canopy Bed. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作四柱床需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "캐노피 침대를 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
+    },
+    "BedsExpanded.config.CanopyBed.ShopPrice": {
+      "en": "What the furniture shops ask for a Canopy Bed before the disaster. The Wooden Bed costs 80 there.",
+      "zh": "灾难前家具店卖四柱床的价格。实木床在那里卖 80。",
+      "text": "재난 전 가구 상점에서 캐노피 침대를 파는 가격입니다. 그곳의 나무 침대는 80입니다."
+    },
+    "BedsExpanded.config.CanopyBed.ShopStock": {
+      "en": "How many Canopy Beds each furniture shop has for sale before the disaster. These are the shops that sell the Wooden Bed. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Beds you already bought stay yours.",
+      "zh": "灾难前每家家具店有几张四柱床出售，也就是出售实木床的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "재난 전 가구 상점마다 파는 캐노피 침대의 수입니다. 나무 침대를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 침대는 그대로 남습니다."
+    }
+  }
+}
