@@ -64,7 +64,7 @@ Then delete `BedsExpanded.dll` from the `BepInEx\plugins` folder. To remove its 
 
 - Survival Log 1.2.24806.
 - BepInEx for Survival Log.
-- [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.33.0 or newer. Beds Expanded does not load without it. It applies settings changed on the Mod Manager's Mods screen without a restart.
+- [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.50.0 or newer. Beds Expanded does not load without it. It applies settings changed on the Mod Manager's Mods screen without a restart.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file. Each bed's materials and what it gives back when taken down show as item cards with the item's picture and name: pick an item from a list and set how many, with no item ids to look up.
 
 ## Install

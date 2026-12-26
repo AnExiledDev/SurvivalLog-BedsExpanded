@@ -48,6 +48,8 @@ internal static class BedModel
 
         _log = log;
 
+        foreach (var look in Looks) look.Build = ModelBuilds.Add("Beds Expanded", look.Name, () => Template(look));
+
         hooks.Patch(typeof(BedModel), typeof(BattleResource), "LoadOfficialPrefab", new[] { typeof(string) }, prefix: nameof(GiveOurModel), consequence: ifMissed);
         hooks.Patch(typeof(BedModel), typeof(PreLoaderDataExtension), "AddChild", prefix: nameof(SkipPreloadingOurModel), consequence: ifMissed);
     }
@@ -65,17 +67,7 @@ internal static class BedModel
     {
         if (LookAt(__0) is not { } look) return true;
 
-        try
-        {
-            __result = Template(look) ?? BattleResource.LoadPrefabWithFallback(look.StockPath);
-        }
-        catch (Exception ex)
-        {
-            if (!look.HasFailed) _log($"the {look.Name}'s model could not be built, so it has the game's look: {ex}");
-
-            look.HasFailed = true;
-            __result = BattleResource.LoadPrefabWithFallback(look.StockPath);
-        }
+        __result = look.Build?.Get() ?? BattleResource.LoadPrefabWithFallback(look.StockPath);
 
         return false;
     }
@@ -87,14 +79,11 @@ internal static class BedModel
     {
         if (look.Template != null && !look.Template.WasCollected) return look.Template;
 
-        if (look.HasFailed) return null;
-
         var stock = BattleResource.LoadPrefabWithFallback(look.StockPath);
 
         if (stock == null)
         {
             _log($"the prefab {look.StockPath} is missing, so the {look.Name} has no model");
-            look.HasFailed = true;
 
             return null;
         }
@@ -417,7 +406,8 @@ internal static class BedModel
 
         public Model? Model { get; set; }
 
-        public bool HasFailed { get; set; }
+        /// <summary>The Toolkit builds this model while a map loads.</summary>
+        public ModelBuild? Build { get; set; }
     }
 
     internal static byte[] Resource(string name)
