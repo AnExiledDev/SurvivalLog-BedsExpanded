@@ -15,7 +15,8 @@ Beds Expanded adds three new beds to Survival Log, and each one is good at somet
 [*][b]Dye them[/b]: craft a bed in any of the game's 8 colors, or dye it later like other furniture. The color goes on the Memory Foam Bed's duvet, the Heated Bed's quilt and the Canopy Bed's curtains.[/*]
 [*][b]Settings[/b]: you set each bed's Stamina, materials, what it gives back when taken down, Production level, shop price and shop stock, plus the Heated Bed's power and heat and the Canopy Bed's Morale. Change them on the Mod Manager's Mods screen or in the config file.[/*]
 [*][b]Safe to remove[/b]: the game saves each new bed as a Wooden Bed, so a save still loads without the mod. Before you remove it, turn on the UninstallPrep setting and load your save. The new beds' packages in bags and storage become Wooden Bed Packages, so nothing is lost. Then save, quit and delete BedsExpanded.dll.[/*]
-[*][b]Seven languages[/b]: English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations and need Exiled's Toolkit 0.47.0 or later (0.53.1 for Spanish). The beds' names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's Language setting.[/*]
+[*][b]Christmas looks[/b]: All three beds have a Christmas look. It works like the Christmas looks in the game: pick it in the Renovation tab of Planning Mode. You need the game's free Christmas DLC, Survival Log: Christmas at World's End, and to claim its Christmas Furniture Skins in your save.[/*]
+[*][b]Seven languages[/b]: English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations. The beds' names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's Language setting.[/*]
 [/list]
 
 [size=5]Default numbers[/size]
@@ -34,7 +35,7 @@ Stamina is for a full 6-hour sleep, before talents and buffs. A sleep ends early
 [list]
 [*]Survival Log 1.2.24806. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
-[*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.50.0 or newer. Beds Expanded does not load without it. It applies settings changed on the Mod Manager's Mods screen without a restart.[/*]
+[*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.55.0 or newer. Beds Expanded does not load without it. It applies settings changed on the Mod Manager's Mods screen without a restart.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file. Each bed's materials and what it gives back when taken down show as item cards with the item's picture and name: pick an item from a list and set how many, with no item ids to look up.[/*]
 [/list]
 
@@ -71,7 +72,8 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-BedsExpan
 [*][b]可以染色[/b]：制作时可以选 8 种颜色中的任意一种，之后也能像其他家具一样再染色。变色的是记忆棉床的羽绒被、电热床的绗缝被和四柱床的床帘。[/*]
 [*][b]设置[/b]：每张床恢复的体力、材料、拆除返还、生产等级、商店价格和库存都由你决定，电热床的耗电和供暖、四柱床增加的心态也能调。可以在 Mod Manager 的「模组」界面改，也可以改配置文件。[/*]
 [*][b]可以放心移除[/b]：游戏会把每张新床存成实木床，所以移除本模组后存档仍能读取。移除前请先打开 UninstallPrep 设置并读取存档：背包和储物里的新床包裹会变成实木床包裹，不会丢失。然后存档、退出，再删除 BedsExpanded.dll。[/*]
-[*][b]七种语言[/b]：英文、中文、韩文、日文、俄文、法文和西班牙文。韩文、日文、俄文、法文和西班牙文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本（西班牙文需要 0.53.1）。床的名称和说明跟随游戏的翻译包。游戏没有法语翻译包，所以在 Exiled's Toolkit 的「Language」设置中选择法语后，只有本模组的设置会显示法语。[/*]
+[*][b]圣诞外观[/b]：三张新床都有圣诞外观，用法和游戏里的圣诞外观一样：在规划模式的「装修」页签里选择。需要游戏的免费 DLC「生存日志：末日也要过圣诞」，并在存档里领取「圣诞家具外观」。[/*]
+[*][b]七种语言[/b]：英文、中文、韩文、日文、俄文、法文和西班牙文。韩文、日文、俄文、法文和西班牙文是机器翻译。床的名称和说明跟随游戏的翻译包。游戏没有法语翻译包，所以在 Exiled's Toolkit 的「Language」设置中选择法语后，只有本模组的设置会显示法语。[/*]
 [/list]
 
 [size=5]默认数值[/size]
@@ -89,7 +91,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-BedsExpan
 [list]
 [*]Survival Log 1.2.24806。游戏更新后，在模组更新前可能无法使用。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
-[*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.50.0 或更新版本。没有它本模组不会加载。它让在 Mod Manager 的「模组」界面改动的设置无需重启游戏即可生效。[/*]
+[*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.55.0 或更新版本。没有它本模组不会加载。它让在 Mod Manager 的「模组」界面改动的设置无需重启游戏即可生效。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明，不用打开配置文件。每张床的材料和拆除返还都显示为物品卡片，带物品图片和名称：从列表里挑物品、设好数量即可，不用查物品编号。[/*]
 [/list]
 

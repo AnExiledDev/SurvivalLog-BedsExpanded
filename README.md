@@ -25,7 +25,9 @@ These are the numbers with the default settings, before talents and buffs. You c
 - Waking early or taking a nap in the Canopy Bed gives no extra Morale.
 - The Heated Bed turns itself on when someone sleeps or naps in it and off when they get up. It draws no power the rest of the time. You can sleep in it without power, but it won't warm the room.
 
-The mod comes in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations and need Exiled's Toolkit 0.47.0 or later (0.53.1 for Spanish). The beds' names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's `Language` setting.
+All three beds have a Christmas look. It works like the Christmas looks in the game: pick it in the Renovation tab of Planning Mode. You need the game's free Christmas DLC, Survival Log: Christmas at World's End, and to claim its Christmas Furniture Skins in your save.
+
+The mod comes in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations. The beds' names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's `Language` setting.
 
 ## Getting them
 
@@ -64,7 +66,7 @@ Then delete `BedsExpanded.dll` from the `BepInEx\plugins` folder. To remove its 
 
 - Survival Log 1.2.24806.
 - BepInEx for Survival Log.
-- [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.50.0 or newer. Beds Expanded does not load without it. It applies settings changed on the Mod Manager's Mods screen without a restart.
+- [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.55.0 or newer. Beds Expanded does not load without it. It applies settings changed on the Mod Manager's Mods screen without a restart.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file. Each bed's materials and what it gives back when taken down show as item cards with the item's picture and name: pick an item from a list and set how many, with no item ids to look up.
 
 ## Install

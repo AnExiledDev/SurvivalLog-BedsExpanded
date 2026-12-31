@@ -50,6 +50,8 @@ internal static class BedModel
 
         foreach (var look in Looks) look.Build = ModelBuilds.Add("Beds Expanded", look.Name, () => Template(look));
 
+        foreach (var kind in BedRows.All) ChristmasLooks.Add("Beds Expanded", kind.Name, kind.Ids.Furniture, kind.ResName, () => Resource(kind.ModelFile.Replace(".glb", "_Xmas.glb")));
+
         hooks.Patch(typeof(BedModel), typeof(BattleResource), "LoadOfficialPrefab", new[] { typeof(string) }, prefix: nameof(GiveOurModel), consequence: ifMissed);
         hooks.Patch(typeof(BedModel), typeof(PreLoaderDataExtension), "AddChild", prefix: nameof(SkipPreloadingOurModel), consequence: ifMissed);
     }
