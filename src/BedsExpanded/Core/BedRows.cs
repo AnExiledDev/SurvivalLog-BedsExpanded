@@ -139,6 +139,23 @@ public static class BedRows
     /// <summary>The bed whose Sleep button runs this effect, or null for any other effect. Naps are left out.</summary>
     public static BedKind? OfSleepEffect(int effect) => All.FirstOrDefault(kind => kind.Sleep == effect);
 
+    /// <summary>
+    /// Whether a furniture save is one of the beds, standing or packed, from its ids alone. The save hooks run for every
+    /// furniture in the game, so they check this before reading the rest of the save. It says yes to exactly the saves
+    /// <see cref="SaveTwin.ToStock"/> can change.
+    /// </summary>
+    public static bool HasBed(int agentConfigId, bool isBagFurniture, int bagFurnitureConfigId)
+    {
+        for (var i = 0; i < All.Count; i++)
+        {
+            var furniture = All[i].Ids.Furniture;
+
+            if (agentConfigId == furniture || (isBagFurniture && bagFurnitureConfigId == furniture)) return true;
+        }
+
+        return false;
+    }
+
     /// <summary>The key the game files a recipe under: its materials, sorted.</summary>
     public static string MaterialKey(IEnumerable<int> materials) => string.Join(",", materials.OrderBy(id => id));
 

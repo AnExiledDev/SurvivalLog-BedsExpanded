@@ -39,6 +39,10 @@ internal static class SavePatches
         {
             if (__0 == null) return;
 
+            // This runs for every furniture on every save, so anything that is not a bed stops here, before the name
+            // and the rest are read.
+            if (!BedRows.HasBed(__0.AgentConfigId, __0.IsBagFurniture, __0.BagFurnitureConfigId)) return;
+
             var fields = Read(__0);
 
             if (SaveTwin.ToStock(ref fields, BedRows.All)) Write(__0, fields);

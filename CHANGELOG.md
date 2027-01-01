@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+
+- Saving the game does less work. Beds Expanded now skips everything that isn't one of its beds.
+
 ## 0.3.0
 
 - New: all three beds have a Christmas look. It works like the Christmas looks in the game: pick it in the Renovation tab of Planning Mode. You need the game's free Christmas DLC, Survival Log: Christmas at World's End, and to claim its Christmas Furniture Skins in your save.

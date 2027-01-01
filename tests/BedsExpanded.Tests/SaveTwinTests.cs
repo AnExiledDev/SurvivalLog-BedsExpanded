@@ -141,4 +141,44 @@ public class SaveTwinTests
         Assert.True(SaveTwin.FromStock(ref save, SaveTwin.Loadable(Kinds, new[] { Kind("Canopy") })));
         Assert.Equal(kind.Ids.Furniture, save.AgentConfigId);
     }
+
+    // The save hook skips a save on the ids alone, so every bed must still be found, standing or packed.
+    [Theory]
+    [InlineData("Foam")]
+    [InlineData("Heated")]
+    [InlineData("Canopy")]
+    public void TheIdCheckFindsEveryBedStandingOrPacked(string part)
+    {
+        var kind = Kind(part);
+
+        Assert.True(BedRows.HasBed(kind.Ids.Furniture, false, 0));
+        Assert.True(BedRows.HasBed(7, true, kind.Ids.Furniture));
+    }
+
+    // Whatever the id check skips must be something the swap would have left alone anyway.
+    [Fact]
+    public void WhatTheIdCheckSkipsTheSwapLeavesAlone()
+    {
+        var ids = new List<int> { 0, 7, BedRows.Wooden.Furniture };
+
+        foreach (var kind in Kinds) ids.AddRange(new[] { kind.Ids.Furniture, kind.Ids.Item, kind.Ids.Recipe });
+
+        foreach (var agent in ids)
+            foreach (var isBag in new[] { false, true })
+                foreach (var bag in ids)
+                {
+                    if (BedRows.HasBed(agent, isBag, bag)) continue;
+
+                    var save = new SaveTwin.Fields { AgentConfigId = agent, IsBagFurniture = isBag, BagFurnitureConfigId = bag };
+
+                    Assert.False(SaveTwin.ToStock(ref save, Kinds));
+                }
+    }
+
+    // A bed id sitting in the packed field of a save that is not packed is not a bed.
+    [Fact]
+    public void APackedIdOnAnUnpackedSaveIsNotABed()
+    {
+        Assert.False(BedRows.HasBed(BedRows.Wooden.Furniture, false, Kind("Foam").Ids.Furniture));
+    }
 }
